@@ -1,0 +1,30 @@
+[20:12:26] start label=baseline reps=3 stages=[1, 2, 4, 8, 16, 32]
+[20:17:15] rep1 vus1: {"upload_avg_ms": 2561.4118140845067, "upload_p95_ms": 4274.5674500000005, "upload_error_rate": 0, "read_p95_ms": 191.729415, "heap_before_gc_peak_mb": 365, "gc_count": 500, "hikari_pending_max": 0.0, "oom_in_log": 0, "app_alive_after": true}
+[20:21:22] rep1 vus2: {"upload_avg_ms": 2671.14067132353, "upload_p95_ms": 3457.3819750000002, "upload_error_rate": 0, "read_p95_ms": 141.1127, "heap_before_gc_peak_mb": 379, "gc_count": 756, "hikari_pending_max": 0.0, "oom_in_log": 0, "app_alive_after": true}
+[20:25:29] rep1 vus4: {"upload_avg_ms": 2856.188066403162, "upload_p95_ms": 3511.5429599999998, "upload_error_rate": 0, "read_p95_ms": 170.9264, "heap_before_gc_peak_mb": 380, "gc_count": 1420, "hikari_pending_max": 0.0, "oom_in_log": 0, "app_alive_after": true}
+[20:29:40] rep1 vus8: {"upload_avg_ms": 4394.912456193354, "upload_p95_ms": 5661.8035, "upload_error_rate": 0.030211480362537766, "read_p95_ms": 888.5595, "heap_before_gc_peak_mb": 381, "gc_count": 1571, "hikari_pending_max": 10.0, "oom_in_log": 20, "app_alive_after": true}
+[20:33:58] rep1 vus16: {"upload_avg_ms": 8485.142547550435, "upload_p95_ms": 11263.778639999997, "upload_error_rate": 0.07780979827089338, "read_p95_ms": 7314.641789999999, "heap_before_gc_peak_mb": 380, "gc_count": 1611, "hikari_pending_max": 63.0, "oom_in_log": 54, "app_alive_after": true}
+[20:38:29] rep1 vus32: {"upload_avg_ms": 16422.57104250681, "upload_p95_ms": 24527.804419999997, "upload_error_rate": 0.04632152588555858, "read_p95_ms": 20428.6294, "heap_before_gc_peak_mb": 381, "gc_count": 1568, "hikari_pending_max": 166.0, "oom_in_log": 34, "app_alive_after": true}
+[20:43:09] rep2 vus1: {"upload_avg_ms": 1284.6747730496454, "upload_p95_ms": 1757.9179, "upload_error_rate": 0, "read_p95_ms": 48.0844, "heap_before_gc_peak_mb": 352, "gc_count": 754, "hikari_pending_max": 0.0, "oom_in_log": 0, "app_alive_after": true}
+[20:47:13] rep2 vus2: {"upload_avg_ms": 1941.0164623655912, "upload_p95_ms": 2424.64295, "upload_error_rate": 0, "read_p95_ms": 76.2802, "heap_before_gc_peak_mb": 315, "gc_count": 1206, "hikari_pending_max": 0.0, "oom_in_log": 0, "app_alive_after": true}
+[20:51:19] rep2 vus4: {"upload_avg_ms": 2870.7707702380944, "upload_p95_ms": 3797.321645, "upload_error_rate": 0.003968253968253968, "read_p95_ms": 189.1598, "heap_before_gc_peak_mb": 380, "gc_count": 1389, "hikari_pending_max": 0.0, "oom_in_log": 2, "app_alive_after": true}
+[20:55:28] rep2 vus8: {"upload_avg_ms": 4506.872808359134, "upload_p95_ms": 6018.92308, "upload_error_rate": 0.015479876160990712, "read_p95_ms": 816.4992, "heap_before_gc_peak_mb": 380, "gc_count": 1481, "hikari_pending_max": 12.0, "oom_in_log": 10, "app_alive_after": true}
+[20:59:46] rep2 vus16: {"upload_avg_ms": 9243.81680186916, "upload_p95_ms": 12262.566, "upload_error_rate": 0.07476635514018691, "read_p95_ms": 7328.748369999999, "heap_before_gc_peak_mb": 379, "gc_count": 1525, "hikari_pending_max": 68.0, "oom_in_log": 48, "app_alive_after": true}
+[21:04:22] rep2 vus32: {"upload_avg_ms": 18541.420388, "upload_p95_ms": 26664.28342, "upload_error_rate": 0.07076923076923076, "read_p95_ms": 22814.8419, "heap_before_gc_peak_mb": 382, "gc_count": 1512, "hikari_pending_max": 186.0, "oom_in_log": 46, "app_alive_after": true}
+[00:45:26] start label=baseline reps=3 stages=[1, 2, 4, 8, 16, 32]
+Traceback (most recent call last):
+  File "C:\Users\soo71\github\myotboo\loadtest\run_image_load.py", line 280, in <module>
+    main()
+  File "C:\Users\soo71\github\myotboo\loadtest\run_image_load.py", line 224, in main
+    app.start()
+  File "C:\Users\soo71\github\myotboo\loadtest\run_image_load.py", line 90, in start
+    raise RuntimeError('app exited during startup')
+RuntimeError: app exited during startup
+[01:00:11] start label=baseline reps=3 stages=[1, 2, 4, 8, 16, 32]
+[01:04:56] rep3 vus1: {"upload_avg_ms": 1104.4727650306747, "upload_p95_ms": 1845.27464, "upload_error_rate": 0, "read_p95_ms": 50.4401, "heap_before_gc_peak_mb": 355, "gc_count": 483, "hikari_pending_max": 0.0, "oom_in_log": 0, "app_alive_after": true}
+[01:09:01] rep3 vus2: {"upload_avg_ms": 1670.0576759259263, "upload_p95_ms": 2887.811825, "upload_error_rate": 0, "read_p95_ms": 47.8555, "heap_before_gc_peak_mb": 351, "gc_count": 1008, "hikari_pending_max": 0.0, "oom_in_log": 0, "app_alive_after": true}
+[01:13:09] rep3 vus4: {"upload_avg_ms": 3564.723889705881, "upload_p95_ms": 5402.1938, "upload_error_rate": 0, "read_p95_ms": 269.1441, "heap_before_gc_peak_mb": 379, "gc_count": 1171, "hikari_pending_max": 0.0, "oom_in_log": 0, "app_alive_after": true}
+[01:17:21] rep3 vus8: {"upload_avg_ms": 7501.032896907219, "upload_p95_ms": 16442.58922499998, "upload_error_rate": 0.03608247422680412, "read_p95_ms": 5807.869114999997, "heap_before_gc_peak_mb": 379, "gc_count": 1013, "hikari_pending_max": 54.0, "oom_in_log": 14, "app_alive_after": true}
+[01:21:45] rep3 vus16: {"upload_avg_ms": 13887.839217592602, "upload_p95_ms": 23941.98805, "upload_error_rate": 0.12037037037037036, "read_p95_ms": 14173.818999999998, "heap_before_gc_peak_mb": 380, "gc_count": 1139, "hikari_pending_max": 111.0, "oom_in_log": 52, "app_alive_after": true}
+[01:26:36] rep3 vus32: {"upload_avg_ms": 26346.03499576269, "upload_p95_ms": 44633.1896, "upload_error_rate": 0.15677966101694915, "read_p95_ms": 35033.122535, "heap_before_gc_peak_mb": 380, "gc_count": 1172, "hikari_pending_max": 190.0, "oom_in_log": 74, "app_alive_after": true}
+[01:26:36] done
