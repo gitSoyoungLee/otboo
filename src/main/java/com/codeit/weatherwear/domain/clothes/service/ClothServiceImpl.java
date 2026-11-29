@@ -51,6 +51,7 @@ import org.springframework.retry.annotation.Retryable;
 import org.springframework.retry.support.RetrySynchronizationManager;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.transaction.support.TransactionTemplate;
 import org.springframework.web.multipart.MultipartFile;
 
 @Slf4j
@@ -66,6 +67,7 @@ public class ClothServiceImpl implements ClothService {
   private final List<SiteParser> siteParsers;
   private final AIRecommendationService aiRecommendationService;
   private final ImageProcessor imageProcessor;
+  private final TransactionTemplate transactionTemplate;
 
   /**
    * 이미지를 리사이즈 후 업로드하고 저장된 객체 key를 반환한다.
@@ -90,8 +92,10 @@ public class ClothServiceImpl implements ClothService {
    * @param request 의상 생성 요청 DTO
    * @return 의상 DTO
    */
+  // 트랜잭션은 메서드 전체가 아니라 DB 작업 구간(saveCloth)에만 건다.
+  // 이미지 디코딩·리사이즈·S3 업로드(수 초)는 DB 커넥션을 잡지 않은 채로 수행한다.
+  // (기존: @Transactional 안에서 처리 → 업로드 동안 커넥션 점유 → 부하 시 풀 고갈로 다른 API까지 지연)
   @Override
-  @Transactional
   public ClothesDto create(ClothesCreateRequest request, MultipartFile image) {
 
     log.info(
@@ -99,10 +103,28 @@ public class ClothServiceImpl implements ClothService {
         request.name(),
         request.type());
 
-    // 이미지가 있으면 리사이즈 후 업로드
+    // 1) 트랜잭션 밖: 이미지가 있으면 리사이즈 후 업로드, presigned URL 생성 (DB 접근 없음)
     String thumbnailKey =
         processAndUploadImage(image, ImageProcessingType.CLOTH);
+    String imageUrl =
+        thumbnailKey != null
+            ? imageStorage.get(thumbnailKey)
+            : null;
 
+    // 2) 트랜잭션 안: DB 작업만 짧게
+    try {
+      return transactionTemplate.execute(status -> saveCloth(request, thumbnailKey, imageUrl));
+    } catch (RuntimeException e) {
+      if (thumbnailKey != null) {
+        // 업로드는 끝났는데 DB 저장이 실패하면 참조되지 않는 객체가 남는다. 정리 작업을 위해 key를 남긴다.
+        log.error("[Orphan Image] Cloth save failed after upload. key={}", thumbnailKey);
+      }
+      throw e;
+    }
+  }
+
+  private ClothesDto saveCloth(ClothesCreateRequest request, String thumbnailKey,
+      String imageUrl) {
     // 사용자 조회
     User user = userRepository.findById(request.ownerId())
         .orElseThrow(() -> {
@@ -144,11 +166,6 @@ public class ClothServiceImpl implements ClothService {
         "[Creating Cloth Completed] Id: {}, Cloth Name: {}",
         savedCloth.getId(),
         savedCloth.getName());
-
-    String imageUrl =
-        thumbnailKey != null
-            ? imageStorage.get(thumbnailKey)
-            : null;
 
     aiRecommendationService.evictRecommendationCache(user);
 

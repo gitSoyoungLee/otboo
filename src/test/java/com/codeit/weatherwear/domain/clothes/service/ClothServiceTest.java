@@ -38,6 +38,9 @@ import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 import org.junit.jupiter.api.BeforeEach;
+import org.springframework.transaction.support.SimpleTransactionStatus;
+import org.springframework.transaction.support.TransactionCallback;
+import org.springframework.transaction.support.TransactionTemplate;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
@@ -90,7 +93,14 @@ public class ClothServiceTest {
         mapper,
         siteParsers,
         aiRecommendationService,
-        imageProcessor
+        imageProcessor,
+        // 단위 테스트에서는 실제 트랜잭션 없이 콜백만 실행
+        new TransactionTemplate() {
+          @Override
+          public <T> T execute(TransactionCallback<T> action) {
+            return action.doInTransaction(new SimpleTransactionStatus());
+          }
+        }
     );
 
     ownerId = UUID.randomUUID();
