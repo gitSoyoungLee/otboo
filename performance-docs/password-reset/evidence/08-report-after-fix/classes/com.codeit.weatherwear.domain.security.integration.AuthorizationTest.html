@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - AuthorizationTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>AuthorizationTest</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.codeit.weatherwear.domain.security.integration.html">com.codeit.weatherwear.domain.security.integration</a> &gt; AuthorizationTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">6</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">6.052s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a href="#">Tests</a>
+</li>
+<li>
+<a href="#">Standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Method name</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">다른 사람의 비밀번호를 변경할 수 없다: #userId == principal.userId 테스트</td>
+<td class="success">FailUpdatePassword()</td>
+<td class="success">0.543s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">ADMIN은 권한을 수정할 수 있다: hasRole('ADMIN') 테스트</td>
+<td class="success">adminCanUpadteRole()</td>
+<td class="success">0.684s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">관리자나 자신의 옷이 아니면 삭제할 수 없다: @authorizationEvaluator.isClothOwner(authentication.principal.userId, #clothesId) 테스트</td>
+<td class="success">failDeleteClothes()</td>
+<td class="success">2.752s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">자신의 옷을 삭제할 수 있다: @authorizationEvaluator.isClothOwner(authentication.principal.userId, #clothesId) 테스트</td>
+<td class="success">successDeleteClothes()</td>
+<td class="success">0.643s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">자신의 비밀번호를 변경할 수 있다: #userId == principal.userId 테스트</td>
+<td class="success">successUpdatePassword()</td>
+<td class="success">0.787s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">USER은 권한을 수정할 수 없다: hasRole('ADMIN') 테스트</td>
+<td class="success">userCannotUpadteRole()</td>
+<td class="success">0.643s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>2026-11-29T17:35:19.141+09:00  INFO 30908 --- [weatherwear] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.codeit.weatherwear.domain.security.integration.AuthorizationTest]: AuthorizationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-29T17:35:19.172+09:00  INFO 30908 --- [weatherwear] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.codeit.weatherwear.WeatherwearApplication for test class com.codeit.weatherwear.domain.security.integration.AuthorizationTest
+2026-11-29T17:35:19.342+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:19.472+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:19.485+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-5] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-11-29T17:35:19.596+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-5] .TempPasswordAwareAuthenticationProvider : Authenticated user
+2026-11-29T17:35:19.596+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-5] c.c.w.d.s.c.CustomAuthenticationFilter   : Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=com.codeit.weatherwear.domain.security.customauthentication.CustomUserDetails@4dc8f945, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-11-29T17:35:19.598+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-5] org.hibernate.SQL                        : 
+    select
+        js1_0.id,
+        js1_0.access_token,
+        js1_0.created_at,
+        js1_0.expiration_time,
+        js1_0.refresh_token,
+        js1_0.updated_at,
+        js1_0.user_id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.user_id=?
+2026-11-29T17:35:19.601+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-5] c.c.w.d.s.service.JwtSessionService      : No active JwtSession found for userId: 7aef99d6-da48-4db7-ac84-6ce33cc1f1fd
+2026-11-29T17:35:19.604+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-5] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:19.610+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-5] org.hibernate.SQL                        : 
+    insert 
+    into
+        jwt_sessions
+        (access_token, created_at, expiration_time, refresh_token, updated_at, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:19.646+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-6] org.hibernate.SQL                        : 
+    select
+        js1_0.id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.access_token=? 
+    fetch
+        first ? rows only
+2026-11-29T17:35:19.657+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-6] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:19.717+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-6] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:19.904+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-6] org.hibernate.SQL                        : 
+    update
+        users 
+    set
+        birth_date=?,
+        email=?,
+        gender=?,
+        linked_oauth_providers=?,
+        location_id=?,
+        locked=?,
+        name=?,
+        password=?,
+        profile_image_url=?,
+        role=?,
+        temp_password=?,
+        temp_password_expiration_time=?,
+        temperature_sensitivity=?,
+        updated_at=? 
+    where
+        id=?
+2026-11-29T17:35:19.918+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0
+2026-11-29T17:35:19.923+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:19.928+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:19.935+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.type,
+        c1_0.image_url,
+        c1_0.created_at,
+        c1_0.name,
+        c1_0.updated_at,
+        c1_0.owner_id 
+    from
+        clothes c1_0
+2026-11-29T17:35:20.117+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:20.270+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:20.283+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-9] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-11-29T17:35:20.435+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-9] .TempPasswordAwareAuthenticationProvider : Authenticated user
+2026-11-29T17:35:20.436+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-9] c.c.w.d.s.c.CustomAuthenticationFilter   : Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=com.codeit.weatherwear.domain.security.customauthentication.CustomUserDetails@74029ac5, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-11-29T17:35:20.438+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-9] org.hibernate.SQL                        : 
+    select
+        js1_0.id,
+        js1_0.access_token,
+        js1_0.created_at,
+        js1_0.expiration_time,
+        js1_0.refresh_token,
+        js1_0.updated_at,
+        js1_0.user_id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.user_id=?
+2026-11-29T17:35:20.441+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-9] c.c.w.d.s.service.JwtSessionService      : No active JwtSession found for userId: 918ebc2c-b25f-4338-b530-2da93388f750
+2026-11-29T17:35:20.445+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-9] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:20.451+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-9] org.hibernate.SQL                        : 
+    insert 
+    into
+        jwt_sessions
+        (access_token, created_at, expiration_time, refresh_token, updated_at, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:20.513+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-8] org.hibernate.SQL                        : 
+    select
+        js1_0.id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.access_token=? 
+    fetch
+        first ? rows only
+2026-11-29T17:35:20.522+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-8] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:20.580+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0
+2026-11-29T17:35:20.585+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:20.589+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:20.595+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.type,
+        c1_0.image_url,
+        c1_0.created_at,
+        c1_0.name,
+        c1_0.updated_at,
+        c1_0.owner_id 
+    from
+        clothes c1_0
+2026-11-29T17:35:20.749+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:20.899+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:20.912+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-3] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-11-29T17:35:21.050+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-3] .TempPasswordAwareAuthenticationProvider : Authenticated user
+2026-11-29T17:35:21.050+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-3] c.c.w.d.s.c.CustomAuthenticationFilter   : Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=com.codeit.weatherwear.domain.security.customauthentication.CustomUserDetails@7a55588c, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-11-29T17:35:21.053+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-3] org.hibernate.SQL                        : 
+    select
+        js1_0.id,
+        js1_0.access_token,
+        js1_0.created_at,
+        js1_0.expiration_time,
+        js1_0.refresh_token,
+        js1_0.updated_at,
+        js1_0.user_id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.user_id=?
+2026-11-29T17:35:21.056+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-3] c.c.w.d.s.service.JwtSessionService      : No active JwtSession found for userId: f67fb650-d038-40fc-b960-7396004a5a14
+2026-11-29T17:35:21.059+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-3] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:21.066+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-3] org.hibernate.SQL                        : 
+    insert 
+    into
+        jwt_sessions
+        (access_token, created_at, expiration_time, refresh_token, updated_at, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:21.099+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-1] org.hibernate.SQL                        : 
+    select
+        js1_0.id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.access_token=? 
+    fetch
+        first ? rows only
+2026-11-29T17:35:21.105+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-1] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:21.124+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0
+2026-11-29T17:35:21.129+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:21.133+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:21.139+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.type,
+        c1_0.image_url,
+        c1_0.created_at,
+        c1_0.name,
+        c1_0.updated_at,
+        c1_0.owner_id 
+    from
+        clothes c1_0
+2026-11-29T17:35:21.292+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:21.359+09:00  INFO 30908 --- [weatherwear] [MessageBroker-1] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 3, active threads = 1, queued tasks = 2, completed tasks = 0]
+2026-11-29T17:35:21.444+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:21.459+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-4] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-11-29T17:35:21.625+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-4] .TempPasswordAwareAuthenticationProvider : Authenticated user
+2026-11-29T17:35:21.625+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-4] c.c.w.d.s.c.CustomAuthenticationFilter   : Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=com.codeit.weatherwear.domain.security.customauthentication.CustomUserDetails@49badee0, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[ROLE_ADMIN]]
+2026-11-29T17:35:21.627+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-4] org.hibernate.SQL                        : 
+    select
+        js1_0.id,
+        js1_0.access_token,
+        js1_0.created_at,
+        js1_0.expiration_time,
+        js1_0.refresh_token,
+        js1_0.updated_at,
+        js1_0.user_id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.user_id=?
+2026-11-29T17:35:21.631+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-4] c.c.w.d.s.service.JwtSessionService      : No active JwtSession found for userId: 0ed78eaa-df6a-4b2b-951d-34c25e5f3018
+2026-11-29T17:35:21.635+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-4] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:21.642+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-4] org.hibernate.SQL                        : 
+    insert 
+    into
+        jwt_sessions
+        (access_token, created_at, expiration_time, refresh_token, updated_at, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:21.676+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-7] org.hibernate.SQL                        : 
+    select
+        js1_0.id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.access_token=? 
+    fetch
+        first ? rows only
+2026-11-29T17:35:21.684+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-7] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:21.704+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-7] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:21.713+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-7] org.hibernate.SQL                        : 
+    select
+        js1_0.id,
+        js1_0.access_token,
+        js1_0.created_at,
+        js1_0.expiration_time,
+        js1_0.refresh_token,
+        js1_0.updated_at,
+        js1_0.user_id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.user_id=?
+2026-11-29T17:35:21.719+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-7] c.c.w.d.s.service.JwtSessionService      : No active JwtSession found for userId: a2a49dd9-a69d-4df1-9b5e-5a55dd4e0550
+2026-11-29T17:35:21.723+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-7] org.hibernate.SQL                        : 
+    update
+        users 
+    set
+        birth_date=?,
+        email=?,
+        gender=?,
+        linked_oauth_providers=?,
+        location_id=?,
+        locked=?,
+        name=?,
+        password=?,
+        profile_image_url=?,
+        role=?,
+        temp_password=?,
+        temp_password_expiration_time=?,
+        temperature_sensitivity=?,
+        updated_at=? 
+    where
+        id=?
+2026-11-29T17:35:21.789+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0
+2026-11-29T17:35:21.797+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:21.803+09:00  INFO 30908 --- [weatherwear] [        event-1] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:9810]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = weatherwear-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-11-29T17:35:21.804+09:00  INFO 30908 --- [weatherwear] [        event-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-11-29T17:35:21.817+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:21.823+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.type,
+        c1_0.image_url,
+        c1_0.created_at,
+        c1_0.name,
+        c1_0.updated_at,
+        c1_0.owner_id 
+    from
+        clothes c1_0
+2026-11-29T17:35:21.908+09:00  INFO 30908 --- [weatherwear] [        event-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=weatherwear-producer-1] Instantiated an idempotent producer.
+2026-11-29T17:35:21.994+09:00  INFO 30908 --- [weatherwear] [        event-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
+2026-11-29T17:35:21.995+09:00  INFO 30908 --- [weatherwear] [        event-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
+2026-11-29T17:35:21.995+09:00  INFO 30908 --- [weatherwear] [        event-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1795941321994
+2026-11-29T17:35:22.035+09:00  INFO 30908 --- [weatherwear] [wear-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=weatherwear-producer-1] Cluster ID: 4L6g3nShT-eMCtK--X86sw
+2026-11-29T17:35:22.086+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:22.205+09:00  INFO 30908 --- [weatherwear] [wear-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=weatherwear-producer-1] ProducerId set to 0 with epoch 0
+2026-11-29T17:35:22.375+09:00  INFO 30908 --- [weatherwear] [wear-producer-1] c.c.w.g.e.p.NotificationKafkaPublisher   : Produced event to topic weatherwear.role_changed: value = {&quot;receiverId&quot;:&quot;a2a49dd9-a69d-4df1-9b5e-5a55dd4e0550&quot;,&quot;newRoles&quot;:&quot;ADMIN&quot;,&quot;previousRoles&quot;:&quot;USER&quot;}
+2026-11-29T17:35:22.393+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:22.458+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:22.779+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        clothes
+        (type, image_url, created_at, name, updated_at, owner_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:23.056+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-6] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-11-29T17:35:23.244+09:00 DEBUG 30908 --- [weatherwear] [        event-1] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:23.358+09:00 ERROR 30908 --- [weatherwear] [        event-1] .a.i.SimpleAsyncUncaughtExceptionHandler : Unexpected exception occurred invoking async method: public void com.codeit.weatherwear.global.event.listener.NotificationKafkaListener.handleRoleChangedEvent(java.lang.String)
+
+com.codeit.weatherwear.domain.user.exception.UserNotFoundException: 사용자 확인 실패
+	at com.codeit.weatherwear.domain.notification.NotificationService.create(NotificationService.java:37) ~[main/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359) ~[spring-aop-6.2.8.jar:6.2.8]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.2.8.jar:6.2.8]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.2.8.jar:6.2.8]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380) ~[spring-tx-6.2.8.jar:6.2.8]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.2.8.jar:6.2.8]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.8.jar:6.2.8]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728) ~[spring-aop-6.2.8.jar:6.2.8]
+	at com.codeit.weatherwear.domain.notification.NotificationService$$SpringCGLIB$$0.create(&lt;generated&gt;) ~[main/:na]
+	at com.codeit.weatherwear.global.event.listener.NotificationKafkaListener.handleRoleChangedEvent(NotificationKafkaListener.java:205) ~[main/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359) ~[spring-aop-6.2.8.jar:6.2.8]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.2.8.jar:6.2.8]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.2.8.jar:6.2.8]
+	at org.springframework.aop.interceptor.AsyncExecutionInterceptor.lambda$invoke$0(AsyncExecutionInterceptor.java:114) ~[spring-aop-6.2.8.jar:6.2.8]
+	at org.springframework.security.concurrent.DelegatingSecurityContextCallable.call(DelegatingSecurityContextCallable.java:96) ~[spring-security-core-6.4.7.jar:6.4.7]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:842) ~[na:na]
+
+2026-11-29T17:35:23.669+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-6] .TempPasswordAwareAuthenticationProvider : Authenticated user
+2026-11-29T17:35:23.670+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-6] c.c.w.d.s.c.CustomAuthenticationFilter   : Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=com.codeit.weatherwear.domain.security.customauthentication.CustomUserDetails@739d82be, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-11-29T17:35:23.675+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-6] org.hibernate.SQL                        : 
+    select
+        js1_0.id,
+        js1_0.access_token,
+        js1_0.created_at,
+        js1_0.expiration_time,
+        js1_0.refresh_token,
+        js1_0.updated_at,
+        js1_0.user_id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.user_id=?
+2026-11-29T17:35:23.712+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-6] c.c.w.d.s.service.JwtSessionService      : No active JwtSession found for userId: 45a4b567-c8ce-4cea-bffc-096dc06798ad
+2026-11-29T17:35:23.746+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-6] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:23.803+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-6] org.hibernate.SQL                        : 
+    insert 
+    into
+        jwt_sessions
+        (access_token, created_at, expiration_time, refresh_token, updated_at, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:24.082+09:00 DEBUG 30908 --- [weatherwear] [-auto-3-exec-10] org.hibernate.SQL                        : 
+    select
+        js1_0.id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.access_token=? 
+    fetch
+        first ? rows only
+2026-11-29T17:35:24.179+09:00 DEBUG 30908 --- [weatherwear] [-auto-3-exec-10] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:24.340+09:00 DEBUG 30908 --- [weatherwear] [-auto-3-exec-10] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.type,
+        c1_0.image_url,
+        c1_0.created_at,
+        c1_0.name,
+        c1_0.updated_at,
+        c1_0.owner_id 
+    from
+        clothes c1_0 
+    where
+        c1_0.id=?
+2026-11-29T17:35:24.496+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.type,
+        c1_0.image_url,
+        c1_0.created_at,
+        c1_0.name,
+        c1_0.updated_at,
+        c1_0.owner_id 
+    from
+        clothes c1_0 
+    where
+        c1_0.id=?
+2026-11-29T17:35:24.513+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        cwa1_0.clothes_id,
+        cwa1_0.id,
+        cwa1_0.definition_id,
+        cwa1_0.created_at,
+        cwa1_0.updated_at,
+        cwa1_0.&quot;value&quot; 
+    from
+        clothes_attribute cwa1_0 
+    where
+        cwa1_0.clothes_id=?
+2026-11-29T17:35:24.547+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        clothes 
+    where
+        id=?
+2026-11-29T17:35:24.558+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0
+2026-11-29T17:35:24.564+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:24.569+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:24.576+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.type,
+        c1_0.image_url,
+        c1_0.created_at,
+        c1_0.name,
+        c1_0.updated_at,
+        c1_0.owner_id 
+    from
+        clothes c1_0
+2026-11-29T17:35:24.758+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:24.924+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (birth_date, created_at, email, gender, linked_oauth_providers, location_id, locked, name, password, profile_image_url, role, temp_password, temp_password_expiration_time, temperature_sensitivity, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:24.930+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:24.937+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    insert 
+    into
+        clothes
+        (type, image_url, created_at, name, updated_at, owner_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:24.951+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-8] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-11-29T17:35:25.116+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-8] .TempPasswordAwareAuthenticationProvider : Authenticated user
+2026-11-29T17:35:25.116+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-8] c.c.w.d.s.c.CustomAuthenticationFilter   : Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=com.codeit.weatherwear.domain.security.customauthentication.CustomUserDetails@71564c16, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-11-29T17:35:25.118+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-8] org.hibernate.SQL                        : 
+    select
+        js1_0.id,
+        js1_0.access_token,
+        js1_0.created_at,
+        js1_0.expiration_time,
+        js1_0.refresh_token,
+        js1_0.updated_at,
+        js1_0.user_id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.user_id=?
+2026-11-29T17:35:25.120+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-8] c.c.w.d.s.service.JwtSessionService      : No active JwtSession found for userId: 9cb3b132-a16c-47ef-91f5-c5f707de679c
+2026-11-29T17:35:25.122+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-8] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:25.129+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-8] org.hibernate.SQL                        : 
+    insert 
+    into
+        jwt_sessions
+        (access_token, created_at, expiration_time, refresh_token, updated_at, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-11-29T17:35:25.158+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-2] org.hibernate.SQL                        : 
+    select
+        js1_0.id 
+    from
+        jwt_sessions js1_0 
+    where
+        js1_0.access_token=? 
+    fetch
+        first ? rows only
+2026-11-29T17:35:25.164+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-2] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:25.172+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-2] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.type,
+        c1_0.image_url,
+        c1_0.created_at,
+        c1_0.name,
+        c1_0.updated_at,
+        c1_0.owner_id 
+    from
+        clothes c1_0 
+    where
+        c1_0.id=?
+2026-11-29T17:35:25.180+09:00  INFO 30908 --- [weatherwear] [o-auto-3-exec-2] c.c.w.d.c.service.ClothServiceImpl       : [Start Deleting Cloth] ID: 73806f69-425e-42d5-9060-d4e0c531bbb1
+2026-11-29T17:35:25.182+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-2] org.hibernate.SQL                        : 
+    select
+        cwa1_0.clothes_id,
+        cwa1_0.id,
+        cwa1_0.definition_id,
+        cwa1_0.created_at,
+        cwa1_0.updated_at,
+        cwa1_0.&quot;value&quot; 
+    from
+        clothes_attribute cwa1_0 
+    where
+        cwa1_0.clothes_id=?
+2026-11-29T17:35:25.187+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-2] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-11-29T17:35:25.193+09:00  INFO 30908 --- [weatherwear] [o-auto-3-exec-2] c.c.w.d.r.s.AIRecommendationService      : [CacheEvict] Cleared recommendation cache for user 9cb3b132-a16c-47ef-91f5-c5f707de679c, sensitivity null
+2026-11-29T17:35:25.195+09:00  INFO 30908 --- [weatherwear] [o-auto-3-exec-2] c.c.w.d.c.service.ClothServiceImpl       : [Deleting Cloth Completed] ID: 73806f69-425e-42d5-9060-d4e0c531bbb1
+2026-11-29T17:35:25.197+09:00 DEBUG 30908 --- [weatherwear] [o-auto-3-exec-2] org.hibernate.SQL                        : 
+    delete 
+    from
+        clothes 
+    where
+        id=?
+2026-11-29T17:35:25.209+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.birth_date,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.gender,
+        u1_0.linked_oauth_providers,
+        u1_0.location_id,
+        u1_0.locked,
+        u1_0.name,
+        u1_0.password,
+        u1_0.profile_image_url,
+        u1_0.role,
+        u1_0.temp_password,
+        u1_0.temp_password_expiration_time,
+        u1_0.temperature_sensitivity,
+        u1_0.updated_at 
+    from
+        users u1_0
+2026-11-29T17:35:25.214+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:25.217+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    delete 
+    from
+        users 
+    where
+        id=?
+2026-11-29T17:35:25.222+09:00 DEBUG 30908 --- [weatherwear] [    Test worker] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.type,
+        c1_0.image_url,
+        c1_0.created_at,
+        c1_0.name,
+        c1_0.updated_at,
+        c1_0.owner_id 
+    from
+        clothes c1_0
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 8.14.2</a> at 2026. 11. 29. 오후 5:35:35</p>
+</div>
+</div>
+</body>
+</html>

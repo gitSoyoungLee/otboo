@@ -73,7 +73,11 @@ def metric(path, stat):
         with urllib.request.urlopen(f'{BASE}/actuator/metrics/{path}', timeout=3) as r:
             for m in json.loads(r.read())['measurements']:
                 if m['statistic'] == stat:
-                    return m['value']
+                    try:
+                        return float(m['value'])
+                    except (TypeError, ValueError):
+                        print(f'[metric] non-numeric {path} {stat}: {m["value"]!r}', flush=True)
+                        return None
     except Exception:
         return None
 

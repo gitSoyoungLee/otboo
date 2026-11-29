@@ -1,0 +1,194 @@
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileTestJava
+> Task :processTestResources UP-TO-DATE
+> Task :testClasses
+> Task :test
+
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+
+> Task :test
+
+PasswordResetPoolIsolationTest > [장애3] 메일 서버가 막혀도 비밀번호 초기화 요청은 실패하지 않고, 알림 등이 함께 쓰는 eventExecutor는 메일 작업으로 차지 않는다 FAILED
+    org.opentest4j.AssertionFailedError at PasswordResetPoolIsolationTest.java:104
+
+2026-11-26T01:33:36.550+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-332a037e-2f15-4504-9392-445e26460b18-9, groupId=332a037e-2f15-4504-9392-445e26460b18] Revoke previously assigned partitions weatherwear.direct_message_received-0
+2026-11-26T01:33:36.550+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-weatherwear-5, groupId=weatherwear] Revoke previously assigned partitions weatherwear.new_follower-0
+2026-11-26T01:33:36.550+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-weatherwear-1, groupId=weatherwear] Revoke previously assigned partitions weatherwear.feed_like-0
+2026-11-26T01:33:36.550+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-weatherwear-3, groupId=weatherwear] Revoke previously assigned partitions weatherwear.role_changed-0
+2026-11-26T01:33:36.550+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-weatherwear-7, groupId=weatherwear] Revoke previously assigned partitions weatherwear.cloth_attribute_added-0
+2026-11-26T01:33:36.550+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-weatherwear-4, groupId=weatherwear] Revoke previously assigned partitions weatherwear.new_feed_comment-0
+2026-11-26T01:33:36.550+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-weatherwear-8, groupId=weatherwear] Revoke previously assigned partitions weatherwear.cloth_attribute_updated-0
+2026-11-26T01:33:36.550+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-weatherwear-2, groupId=weatherwear] Revoke previously assigned partitions weatherwear.followee_feed_posted-0
+2026-11-26T01:33:36.551+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-weatherwear-10, groupId=weatherwear] Revoke previously assigned partitions weatherwear.weather_alert-0
+2026-11-26T01:33:36.551+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-weatherwear-6, groupId=weatherwear] Revoke previously assigned partitions weatherwear.direct_message_received-0
+2026-11-26T01:33:36.551+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-90209f6d-fccb-489d-a322-92da3ecea40f-11, groupId=90209f6d-fccb-489d-a322-92da3ecea40f] Revoke previously assigned partitions weatherwear.sse_sent-0
+2026-11-26T01:33:36.554+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: partitions revoked: [weatherwear.role_changed-0]
+2026-11-26T01:33:36.554+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: partitions revoked: [weatherwear.followee_feed_posted-0]
+2026-11-26T01:33:36.554+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: partitions revoked: [weatherwear.cloth_attribute_updated-0]
+2026-11-26T01:33:36.555+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: partitions revoked: [weatherwear.feed_like-0]
+2026-11-26T01:33:36.555+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : 90209f6d-fccb-489d-a322-92da3ecea40f: partitions revoked: [weatherwear.sse_sent-0]
+2026-11-26T01:33:36.555+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: partitions revoked: [weatherwear.new_feed_comment-0]
+2026-11-26T01:33:36.555+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: partitions revoked: [weatherwear.direct_message_received-0]
+2026-11-26T01:33:36.555+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: partitions revoked: [weatherwear.weather_alert-0]
+2026-11-26T01:33:36.555+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : 332a037e-2f15-4504-9392-445e26460b18: partitions revoked: [weatherwear.direct_message_received-0]
+2026-11-26T01:33:36.555+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: partitions revoked: [weatherwear.cloth_attribute_added-0]
+2026-11-26T01:33:36.556+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: partitions revoked: [weatherwear.new_follower-0]
+2026-11-26T01:33:36.560+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-5, groupId=weatherwear] Member consumer-weatherwear-5-a4b41e4a-a98b-4507-a5c4-5cba87725afd sending LeaveGroup request to coordinator localhost:3654 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-11-26T01:33:36.560+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-332a037e-2f15-4504-9392-445e26460b18-9, groupId=332a037e-2f15-4504-9392-445e26460b18] Member consumer-332a037e-2f15-4504-9392-445e26460b18-9-9d5db566-bdbf-4b47-b386-e5e3634cbfeb sending LeaveGroup request to coordinator localhost:3654 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-11-26T01:33:36.560+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-8, groupId=weatherwear] Member consumer-weatherwear-8-43e0281e-134b-42fb-8d9c-b537518e159f sending LeaveGroup request to coordinator localhost:3654 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-11-26T01:33:36.560+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-2, groupId=weatherwear] Member consumer-weatherwear-2-de4ea6c5-a1da-47ba-9864-385fd6d0d934 sending LeaveGroup request to coordinator localhost:3654 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-11-26T01:33:36.560+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-1, groupId=weatherwear] Member consumer-weatherwear-1-46ad8057-4cfa-4585-a0f2-938914e4cdf5 sending LeaveGroup request to coordinator localhost:3654 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-11-26T01:33:36.560+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-6, groupId=weatherwear] Member consumer-weatherwear-6-9d9adad1-39d1-4d00-80a1-58b91990a01f sending LeaveGroup request to coordinator localhost:3654 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-11-26T01:33:36.560+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-90209f6d-fccb-489d-a322-92da3ecea40f-11, groupId=90209f6d-fccb-489d-a322-92da3ecea40f] Member consumer-90209f6d-fccb-489d-a322-92da3ecea40f-11-e0e54010-41ac-438f-a97b-7d87655070e4 sending LeaveGroup request to coordinator localhost:3654 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-11-26T01:33:36.560+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-3, groupId=weatherwear] Member consumer-weatherwear-3-13283c17-f274-4de6-b051-3232116e740f sending LeaveGroup request to coordinator localhost:3654 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-11-26T01:33:36.560+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-7, groupId=weatherwear] Member consumer-weatherwear-7-6194c584-af2b-484f-8ee6-44d841b7d8be sending LeaveGroup request to coordinator localhost:3654 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-11-26T01:33:36.560+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-4, groupId=weatherwear] Member consumer-weatherwear-4-905691af-2a51-4a20-bc2b-0bab149ea88e sending LeaveGroup request to coordinator localhost:3654 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-11-26T01:33:36.560+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-10, groupId=weatherwear] Member consumer-weatherwear-10-5e968471-7253-4042-92cd-10aacde4fb08 sending LeaveGroup request to coordinator localhost:3654 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-11-26T01:33:36.562+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-2, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.562+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-4, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.562+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-2, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.562+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-4, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.562+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-weatherwear-4, groupId=weatherwear] Unsubscribed all topics or patterns and assigned partitions
+2026-11-26T01:33:36.562+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-weatherwear-2, groupId=weatherwear] Unsubscribed all topics or patterns and assigned partitions
+2026-11-26T01:33:36.563+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-8, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.563+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-8, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.563+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-weatherwear-8, groupId=weatherwear] Unsubscribed all topics or patterns and assigned partitions
+2026-11-26T01:33:36.562+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-1, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.563+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-1, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.563+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-weatherwear-1, groupId=weatherwear] Unsubscribed all topics or patterns and assigned partitions
+2026-11-26T01:33:36.563+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-3, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-3, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-weatherwear-3, groupId=weatherwear] Unsubscribed all topics or patterns and assigned partitions
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-7, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.562+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-5, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-6, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-7, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.563+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-332a037e-2f15-4504-9392-445e26460b18-9, groupId=332a037e-2f15-4504-9392-445e26460b18] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-5, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-weatherwear-7, groupId=weatherwear] Unsubscribed all topics or patterns and assigned partitions
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-90209f6d-fccb-489d-a322-92da3ecea40f-11, groupId=90209f6d-fccb-489d-a322-92da3ecea40f] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-90209f6d-fccb-489d-a322-92da3ecea40f-11, groupId=90209f6d-fccb-489d-a322-92da3ecea40f] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-90209f6d-fccb-489d-a322-92da3ecea40f-11, groupId=90209f6d-fccb-489d-a322-92da3ecea40f] Unsubscribed all topics or patterns and assigned partitions
+2026-11-26T01:33:36.565+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-weatherwear-5, groupId=weatherwear] Unsubscribed all topics or patterns and assigned partitions
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-10, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-332a037e-2f15-4504-9392-445e26460b18-9, groupId=332a037e-2f15-4504-9392-445e26460b18] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.564+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-6, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.565+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-332a037e-2f15-4504-9392-445e26460b18-9, groupId=332a037e-2f15-4504-9392-445e26460b18] Unsubscribed all topics or patterns and assigned partitions
+2026-11-26T01:33:36.565+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-10, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.565+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-weatherwear-6, groupId=weatherwear] Unsubscribed all topics or patterns and assigned partitions
+2026-11-26T01:33:36.568+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-weatherwear-10, groupId=weatherwear] Unsubscribed all topics or patterns and assigned partitions
+2026-11-26T01:33:36.576+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-3, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.576+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-3, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.578+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-90209f6d-fccb-489d-a322-92da3ecea40f-11, groupId=90209f6d-fccb-489d-a322-92da3ecea40f] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.578+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-90209f6d-fccb-489d-a322-92da3ecea40f-11, groupId=90209f6d-fccb-489d-a322-92da3ecea40f] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.578+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-2, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.578+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-2, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.580+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-332a037e-2f15-4504-9392-445e26460b18-9, groupId=332a037e-2f15-4504-9392-445e26460b18] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.580+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-332a037e-2f15-4504-9392-445e26460b18-9, groupId=332a037e-2f15-4504-9392-445e26460b18] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.580+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-10, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.580+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-10, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.581+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-7, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.581+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-4, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.581+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-7, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.581+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-4, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.582+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-8, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.582+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-8, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.582+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-6, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.582+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-1, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.582+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-6, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.582+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-1, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.583+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-5, groupId=weatherwear] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.583+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-weatherwear-5, groupId=weatherwear] Request joining group due to: consumer pro-actively leaving the group
+2026-11-26T01:33:36.638+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-26T01:33:36.639+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-26T01:33:36.640+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-26T01:33:36.640+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-26T01:33:36.640+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-26T01:33:36.640+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-26T01:33:36.640+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-26T01:33:36.640+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-26T01:33:36.640+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-26T01:33:36.641+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-26T01:33:36.641+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-26T01:33:36.641+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-26T01:33:36.655+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-26T01:33:36.655+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-26T01:33:36.656+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-26T01:33:36.656+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-26T01:33:36.656+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-26T01:33:36.656+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-26T01:33:36.656+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-26T01:33:36.656+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-26T01:33:36.656+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-26T01:33:36.656+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-26T01:33:36.656+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-26T01:33:36.657+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-26T01:33:36.658+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-26T01:33:36.658+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-26T01:33:36.658+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-26T01:33:36.658+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-26T01:33:36.659+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-26T01:33:36.659+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-26T01:33:36.659+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-26T01:33:36.659+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-26T01:33:36.659+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-26T01:33:36.659+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-26T01:33:36.659+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-26T01:33:36.659+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-26T01:33:36.676+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-26T01:33:36.676+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-26T01:33:36.679+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-26T01:33:36.679+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-26T01:33:36.683+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-26T01:33:36.683+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-26T01:33:36.683+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-26T01:33:36.684+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-26T01:33:36.721+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-332a037e-2f15-4504-9392-445e26460b18-9 unregistered
+2026-11-26T01:33:36.723+09:00  INFO 19340 --- [weatherwear] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : 332a037e-2f15-4504-9392-445e26460b18: Consumer stopped
+2026-11-26T01:33:36.746+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-weatherwear-2 unregistered
+2026-11-26T01:33:36.748+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-weatherwear-1 unregistered
+2026-11-26T01:33:36.748+09:00  INFO 19340 --- [weatherwear] [ntainer#7-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: Consumer stopped
+2026-11-26T01:33:36.749+09:00  INFO 19340 --- [weatherwear] [ntainer#6-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: Consumer stopped
+2026-11-26T01:33:36.759+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-weatherwear-4 unregistered
+2026-11-26T01:33:36.761+09:00  INFO 19340 --- [weatherwear] [ntainer#9-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: Consumer stopped
+2026-11-26T01:33:36.765+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-weatherwear-7 unregistered
+2026-11-26T01:33:36.765+09:00  INFO 19340 --- [weatherwear] [ntainer#4-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: Consumer stopped
+2026-11-26T01:33:36.773+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-weatherwear-8 unregistered
+2026-11-26T01:33:36.774+09:00  INFO 19340 --- [weatherwear] [ntainer#5-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: Consumer stopped
+2026-11-26T01:33:36.797+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-weatherwear-10 unregistered
+2026-11-26T01:33:36.798+09:00  INFO 19340 --- [weatherwear] [ntainer#1-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: Consumer stopped
+2026-11-26T01:33:36.801+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-weatherwear-5 unregistered
+2026-11-26T01:33:36.802+09:00  INFO 19340 --- [weatherwear] [ntainer#2-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: Consumer stopped
+2026-11-26T01:33:36.805+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-weatherwear-6 unregistered
+2026-11-26T01:33:36.806+09:00  INFO 19340 --- [weatherwear] [ntainer#3-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: Consumer stopped
+2026-11-26T01:33:36.807+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-weatherwear-3 unregistered
+2026-11-26T01:33:36.808+09:00  INFO 19340 --- [weatherwear] [ntainer#8-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : weatherwear: Consumer stopped
+2026-11-26T01:33:36.808+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-90209f6d-fccb-489d-a322-92da3ecea40f-11 unregistered
+2026-11-26T01:33:36.809+09:00  INFO 19340 --- [weatherwear] [tainer#10-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : 90209f6d-fccb-489d-a322-92da3ecea40f: Consumer stopped
+2026-11-26T01:33:36.810+09:00  INFO 19340 --- [weatherwear] [ionShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopping...
+2026-11-26T01:33:36.810+09:00  INFO 19340 --- [weatherwear] [ionShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@599d5234]]
+2026-11-26T01:33:36.810+09:00  INFO 19340 --- [weatherwear] [ionShutdownHook] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopped.
+2026-11-26T01:33:37.010+09:00  WARN 19340 --- [weatherwear] [ionShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Custom destroy method 'close' on bean with name 'locationReader' propagated an exception: org.springframework.batch.item.ItemStreamException: Error while closing item reader
+2026-11-26T01:33:37.099+09:00  INFO 19340 --- [weatherwear] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-26T01:33:37.107+09:00  INFO 19340 --- [weatherwear] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-26T01:33:37.122+09:00  INFO 19340 --- [weatherwear] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+
+> Task :test
+
+1 test completed, 1 failed
+
+> Task :test FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':test'.
+> There were failing tests. See the report at: file:///C:/Users/soo71/github/myotboo-password-reset/build/reports/tests/test/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+BUILD FAILED in 3m 1s
+5 actionable tasks: 2 executed, 3 up-to-date

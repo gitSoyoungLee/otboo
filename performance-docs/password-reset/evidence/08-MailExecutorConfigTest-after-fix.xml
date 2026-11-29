@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.codeit.weatherwear.global.config.MailExecutorConfigTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-29T08:35:25.702Z" hostname="소영" time="0.131">
+  <properties/>
+  <testcase name="메일 서버가 막혀 작업이 끝나지 않아도, 스레드와 대기열은 상한을 넘지 않고 초과분은 예외 없이 버려지며 기록된다" classname="com.codeit.weatherwear.global.config.MailExecutorConfigTest" time="0.131"/>
+  <system-out><![CDATA[2026-11-29T17:35:25.706+09:00 ERROR 30908 --- [weatherwear] [    Test worker] c.c.w.global.config.MailExecutorConfig   : [Mail Rejected] mail executor queue is full. queued=3, active=2, poolSize=2
+2026-11-29T17:35:25.706+09:00 ERROR 30908 --- [weatherwear] [    Test worker] c.c.w.global.config.MailExecutorConfig   : [Mail Rejected] mail executor queue is full. queued=3, active=2, poolSize=2
+2026-11-29T17:35:25.706+09:00 ERROR 30908 --- [weatherwear] [    Test worker] c.c.w.global.config.MailExecutorConfig   : [Mail Rejected] mail executor queue is full. queued=3, active=2, poolSize=2
+2026-11-29T17:35:25.706+09:00 ERROR 30908 --- [weatherwear] [    Test worker] c.c.w.global.config.MailExecutorConfig   : [Mail Rejected] mail executor queue is full. queued=3, active=2, poolSize=2
+2026-11-29T17:35:25.706+09:00 ERROR 30908 --- [weatherwear] [    Test worker] c.c.w.global.config.MailExecutorConfig   : [Mail Rejected] mail executor queue is full. queued=3, active=2, poolSize=2
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

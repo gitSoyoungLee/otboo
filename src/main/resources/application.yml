@@ -28,7 +28,9 @@ spring:
       mail:
         smtp:
           auth: true
-          timeout: 5000
+          timeout: 5000            # 응답 읽기 타임아웃(ms)
+          connectiontimeout: 5000  # 연결 타임아웃(ms): 메일 서버 장애 시 스레드가 무한정 묶이지 않게
+          writetimeout: 5000       # 쓰기 타임아웃(ms)
           starttls:
             enable: true
   security:
@@ -111,6 +113,11 @@ jwt:
   refresh-token:
     validity-seconds: 2592000 # 30일
   secret: ${JWT_SECRET:dev-secret-key-must-be-at-least-32-characters-long}
+
+mail:
+  executor:              # 메일 전용 스레드풀 (MailExecutorConfig)
+    pool-size: 4
+    queue-capacity: 100
 
 resetpassword:
   validity-seconds: 600 # 10분
